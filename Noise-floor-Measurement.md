@@ -16,7 +16,21 @@ The dot net framework contains out of the box serial port control which is used 
 
 The result of the measurement is plotted by using gnuplot.
 
+Powersdr settings:
+* NR, NB, ANF set off
+* S-ATT = 0
+* AGC Gain Max
+* AVG on
+* Display refresh rate 60fps.
+* Dither on (resulting in 19db gain)
 
+The c# app:
 
+![noise floor ](https://github.com/pa3gsb/RadioBerry/blob/master/CSharp-NoiseFloor/NoiseFloorApp.png)
 
+After running the result is put in a file, the data is presented by running the plot file ([plot definition](https://github.com/pa3gsb/RadioBerry/blob/master/CSharp-NoiseFloor/plotdef.txt)) in gnuplot.
+
+Resulting in:
+
+![noise floor measurement](https://github.com/pa3gsb/RadioBerry/blob/master/CSharp-NoiseFloor/noise%20floor%20radioberry.png)
 
