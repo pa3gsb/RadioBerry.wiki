@@ -20,6 +20,7 @@ Powersdr settings:
 * NR, NB, ANF set off
 * S-ATT = 0
 * AGC Gain Max
+* AGC slow
 * AVG on
 * Display refresh rate 60fps.
 * Dither on (resulting in 19db gain)
