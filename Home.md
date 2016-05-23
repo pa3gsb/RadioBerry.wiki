@@ -1,6 +1,6 @@
 # RadioBerry wiki
 
-This project is for people which like to experiment with SDR.
+This project is for people who likes to experiment with SDR.
 
 ***
 
