@@ -184,7 +184,7 @@ Radio control Radioberry - RPI
     <td>0</td> 
     <td>17</td>
     <td>Input</td>
-    <td></td>
+    <td>cw_ptt - 51</td>
 	<td>PTT - Transmit controlled via CW (Break-in mode)</td>
   </tr>
   
